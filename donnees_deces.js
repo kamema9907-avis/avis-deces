@@ -1,5 +1,26 @@
 const donneesDeces = [
     {
+        "nom": "Tyris Curran",
+        "date_deces": "",
+        "lien": "https://www.rodriguemontpetitfils.com/fr/component/content/article/1547-tyris-curran.html?catid=34:avis-de-deces&Itemid=431",
+        "salon": "Rodrigue Montpetit & Fils",
+        "date_publication": "2026-12-01"
+    },
+    {
+        "nom": "M. Germain Harrisson",
+        "date_deces": "2026-11-30",
+        "lien": "https://www.jalarin.com/obituaries/m-germain-harrisson/",
+        "salon": "J.A. Larin & Fils",
+        "date_publication": "2026-12-01"
+    },
+    {
+        "nom": "Micheline Vézina Garceau",
+        "date_deces": "2026-11-28",
+        "lien": "https://avisdeces.emontpetit-fils.ca/avis/web/avis-de-deces/micheline-vezina-garceau",
+        "salon": "E. Montpetit & fils",
+        "date_publication": "2026-12-01"
+    },
+    {
         "nom": "Yves Vallières",
         "date_deces": "2026-11-21",
         "lien": "https://avisdeces.emontpetit-fils.ca/avis/web/avis-de-deces/yves-vallieres",
