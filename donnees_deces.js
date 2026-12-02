@@ -1,5 +1,33 @@
 const donneesDeces = [
     {
+        "nom": "Ghislaine Plante Szijarto",
+        "date_deces": "2026-11-26",
+        "lien": "https://avisdeces.emontpetit-fils.ca/avis/web/avis-de-deces/ghislaine-plante-szijarto",
+        "salon": "E. Montpetit & fils",
+        "date_publication": "2026-12-02"
+    },
+    {
+        "nom": "Rollande Charlebois Biron",
+        "date_deces": "2026-11-29",
+        "lien": "https://avisdeces.emontpetit-fils.ca/avis/web/avis-de-deces/rollande-charlebois-biron",
+        "salon": "E. Montpetit & fils",
+        "date_publication": "2026-12-02"
+    },
+    {
+        "nom": "Sylvain Leboeuf",
+        "date_deces": "2026-11-29",
+        "lien": "https://avisdeces.emontpetit-fils.ca/avis/web/avis-de-deces/sylvain-leboeuf",
+        "salon": "E. Montpetit & fils",
+        "date_publication": "2026-12-02"
+    },
+    {
+        "nom": "Gisèle St-Laurent Gosselin",
+        "date_deces": "2026-11-30",
+        "lien": "https://avisdeces.emontpetit-fils.ca/avis/web/avis-de-deces/gisele-st-laurent-gosselin",
+        "salon": "E. Montpetit & fils",
+        "date_publication": "2026-12-02"
+    },
+    {
         "nom": "Tyris Curran",
         "date_deces": "",
         "lien": "https://www.rodriguemontpetitfils.com/fr/component/content/article/1547-tyris-curran.html?catid=34:avis-de-deces&Itemid=431",
