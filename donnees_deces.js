@@ -1,5 +1,54 @@
 const donneesDeces = [
     {
+        "nom": "Diane Haineault",
+        "date_deces": "",
+        "lien": "https://www.rodriguemontpetitfils.com/fr/component/content/article/1548-diane-haineault.html?catid=34:avis-de-deces&Itemid=431",
+        "salon": "Rodrigue Montpetit & Fils",
+        "date_publication": "2026-12-03"
+    },
+    {
+        "nom": "Mme Jeanne Pohu",
+        "date_deces": "2026-12-01",
+        "lien": "https://www.jalarin.com/obituaries/mme-jeanne-pohu/",
+        "salon": "J.A. Larin & Fils",
+        "date_publication": "2026-12-03"
+    },
+    {
+        "nom": "Mme Patricia Picard",
+        "date_deces": "2026-12-01",
+        "lien": "https://www.jalarin.com/obituaries/mme-patricia-picard/",
+        "salon": "J.A. Larin & Fils",
+        "date_publication": "2026-12-03"
+    },
+    {
+        "nom": "Mme Monique Marmen Hatch",
+        "date_deces": "2026-12-02",
+        "lien": "https://www.jalarin.com/obituaries/mme-monique-marmen-hatch/",
+        "salon": "J.A. Larin & Fils",
+        "date_publication": "2026-12-03"
+    },
+    {
+        "nom": "Mme Josiane Hotte",
+        "date_deces": "2026-12-02",
+        "lien": "https://www.jalarin.com/obituaries/mme-josiane-hotte/",
+        "salon": "J.A. Larin & Fils",
+        "date_publication": "2026-12-03"
+    },
+    {
+        "nom": "Mme Carmen Montpetit",
+        "date_deces": "2026-12-03",
+        "lien": "https://www.jalarin.com/obituaries/mme-carmen-montpetit/",
+        "salon": "J.A. Larin & Fils",
+        "date_publication": "2026-12-03"
+    },
+    {
+        "nom": "Jean-Louis Brière",
+        "date_deces": "2026-11-30",
+        "lien": "https://avisdeces.emontpetit-fils.ca/avis/web/avis-de-deces/jean-louis-briere",
+        "salon": "E. Montpetit & fils",
+        "date_publication": "2026-12-03"
+    },
+    {
         "nom": "Ghislaine Plante Szijarto",
         "date_deces": "2026-11-26",
         "lien": "https://avisdeces.emontpetit-fils.ca/avis/web/avis-de-deces/ghislaine-plante-szijarto",
