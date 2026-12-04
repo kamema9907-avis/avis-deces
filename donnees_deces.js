@@ -1,5 +1,26 @@
 const donneesDeces = [
     {
+        "nom": "Robert Arthur",
+        "date_deces": "",
+        "lien": "https://www.rodriguemontpetitfils.com/fr/component/content/article/1549-robert-arthur.html?catid=34:avis-de-deces&Itemid=431",
+        "salon": "Rodrigue Montpetit & Fils",
+        "date_publication": "2026-12-04"
+    },
+    {
+        "nom": "M. Gilles Poulin",
+        "date_deces": "2026-12-03",
+        "lien": "https://www.jalarin.com/obituaries/m-gilles-poulin/",
+        "salon": "J.A. Larin & Fils",
+        "date_publication": "2026-12-04"
+    },
+    {
+        "nom": "M. Rosaire St-Onge",
+        "date_deces": "2026-12-03",
+        "lien": "https://www.jalarin.com/obituaries/m-rosaire-st-onge/",
+        "salon": "J.A. Larin & Fils",
+        "date_publication": "2026-12-04"
+    },
+    {
         "nom": "Diane Haineault",
         "date_deces": "",
         "lien": "https://www.rodriguemontpetitfils.com/fr/component/content/article/1548-diane-haineault.html?catid=34:avis-de-deces&Itemid=431",
