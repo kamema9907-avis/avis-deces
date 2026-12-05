@@ -1,5 +1,19 @@
 const donneesDeces = [
     {
+        "nom": "Denis Deschambault",
+        "date_deces": "",
+        "lien": "https://www.rodriguemontpetitfils.com/fr/component/content/article/1550-denis-deschambault.html?catid=34:avis-de-deces&Itemid=431",
+        "salon": "Rodrigue Montpetit & Fils",
+        "date_publication": "2026-12-05"
+    },
+    {
+        "nom": "Huguette Couillard Déniger",
+        "date_deces": "2026-12-02",
+        "lien": "https://avisdeces.emontpetit-fils.ca/avis/web/avis-de-deces/huguette-couillard-deniger",
+        "salon": "E. Montpetit & fils",
+        "date_publication": "2026-12-05"
+    },
+    {
         "nom": "Robert Arthur",
         "date_deces": "",
         "lien": "https://www.rodriguemontpetitfils.com/fr/component/content/article/1549-robert-arthur.html?catid=34:avis-de-deces&Itemid=431",
