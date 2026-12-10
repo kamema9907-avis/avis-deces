@@ -1,5 +1,26 @@
 const donneesDeces = [
     {
+        "nom": "Mme Micheline Ellemberg Brisebois",
+        "date_deces": "2026-12-09",
+        "lien": "https://www.jalarin.com/obituaries/mme-micheline-ellemberg-brisebois/",
+        "salon": "J.A. Larin & Fils",
+        "date_publication": "2026-12-10"
+    },
+    {
+        "nom": "Mme Jo Anne Demers Génier",
+        "date_deces": "2026-12-09",
+        "lien": "https://www.jalarin.com/obituaries/mme-jo-anne-demers-genier/",
+        "salon": "J.A. Larin & Fils",
+        "date_publication": "2026-12-10"
+    },
+    {
+        "nom": "Sylvio Génier",
+        "date_deces": "2026-12-07",
+        "lien": "https://avisdeces.emontpetit-fils.ca/avis/web/avis-de-deces/sylvio-genier",
+        "salon": "E. Montpetit & fils",
+        "date_publication": "2026-12-10"
+    },
+    {
         "nom": "Gaétane Emond",
         "date_deces": "",
         "lien": "https://www.rodriguemontpetitfils.com/fr/component/content/article/1553-gaetane-emond.html?catid=34:avis-de-deces&Itemid=431",
