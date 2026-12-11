@@ -1,5 +1,26 @@
 const donneesDeces = [
     {
+        "nom": "M. Maurice Arsenault",
+        "date_deces": "2026-12-10",
+        "lien": "https://www.jalarin.com/obituaries/m-maurice-arsenault/",
+        "salon": "J.A. Larin & Fils",
+        "date_publication": "2026-12-11"
+    },
+    {
+        "nom": "Jacques Poirier",
+        "date_deces": "2026-12-04",
+        "lien": "https://avisdeces.emontpetit-fils.ca/avis/web/avis-de-deces/jacques-poirier",
+        "salon": "E. Montpetit & fils",
+        "date_publication": "2026-12-11"
+    },
+    {
+        "nom": "Denise Lalonde",
+        "date_deces": "2026-12-09",
+        "lien": "https://avisdeces.emontpetit-fils.ca/avis/web/avis-de-deces/denise-lalonde",
+        "salon": "E. Montpetit & fils",
+        "date_publication": "2026-12-11"
+    },
+    {
         "nom": "Mme Micheline Ellemberg Brisebois",
         "date_deces": "2026-12-09",
         "lien": "https://www.jalarin.com/obituaries/mme-micheline-ellemberg-brisebois/",
