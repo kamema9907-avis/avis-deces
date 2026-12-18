@@ -1,5 +1,19 @@
 const donneesDeces = [
     {
+        "nom": "M. Raymond Lapointe",
+        "date_deces": "2026-12-17",
+        "lien": "https://www.jalarin.com/obituaries/m-raymond-lapointe/",
+        "salon": "J.A. Larin & Fils",
+        "date_publication": "2026-12-18"
+    },
+    {
+        "nom": "André Cardinal",
+        "date_deces": "2026-12-15",
+        "lien": "https://avisdeces.emontpetit-fils.ca/avis/web/avis-de-deces/andre-cardinal",
+        "salon": "E. Montpetit & fils",
+        "date_publication": "2026-12-18"
+    },
+    {
         "nom": "Mme Josée Ranger",
         "date_deces": "2026-12-16",
         "lien": "https://www.jalarin.com/obituaries/mme-josee-ranger/",
