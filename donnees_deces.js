@@ -1,5 +1,12 @@
 const donneesDeces = [
     {
+        "nom": "Roger Léger",
+        "date_deces": "2026-12-16",
+        "lien": "https://avisdeces.emontpetit-fils.ca/avis/web/avis-de-deces/roger-leger",
+        "salon": "E. Montpetit & fils",
+        "date_publication": "2026-12-20"
+    },
+    {
         "nom": "Phanny Poirier",
         "date_deces": "2026-11-30",
         "lien": "https://avisdeces.emontpetit-fils.ca/avis/web/avis-de-deces/phanny-poirier",
