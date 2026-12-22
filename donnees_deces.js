@@ -1,5 +1,19 @@
 const donneesDeces = [
     {
+        "nom": "Mme Michelyne St-Aubin Duquette",
+        "date_deces": "2026-12-21",
+        "lien": "https://www.jalarin.com/obituaries/mme-michelyne-st-aubin-duquette/",
+        "salon": "J.A. Larin & Fils",
+        "date_publication": "2026-12-22"
+    },
+    {
+        "nom": "Mariette Myre",
+        "date_deces": "2026-12-16",
+        "lien": "https://avisdeces.emontpetit-fils.ca/avis/web/avis-de-deces/mariette-myre",
+        "salon": "E. Montpetit & fils",
+        "date_publication": "2026-12-22"
+    },
+    {
         "nom": "Roger Léger",
         "date_deces": "2026-12-16",
         "lien": "https://avisdeces.emontpetit-fils.ca/avis/web/avis-de-deces/roger-leger",
