@@ -1,5 +1,33 @@
 const donneesDeces = [
     {
+        "nom": "Mme Pierrette Brassard Boulanger",
+        "date_deces": "2026-12-22",
+        "lien": "https://www.jalarin.com/obituaries/mme-pierrette-brassard-boulanger/",
+        "salon": "J.A. Larin & Fils",
+        "date_publication": "2026-12-22"
+    },
+    {
+        "nom": "M. Edson Pierre Trautner Fils-Aimé",
+        "date_deces": "2026-12-22",
+        "lien": "https://www.jalarin.com/obituaries/m-edson-pierre-trautner-fils-aime/",
+        "salon": "J.A. Larin & Fils",
+        "date_publication": "2026-12-22"
+    },
+    {
+        "nom": "Louise Lebeuf",
+        "date_deces": "2026-12-19",
+        "lien": "https://avisdeces.emontpetit-fils.ca/avis/web/avis-de-deces/louise-lebeuf",
+        "salon": "E. Montpetit & fils",
+        "date_publication": "2026-12-22"
+    },
+    {
+        "nom": "Claudette Levac (née Rinfret)",
+        "date_deces": "2026-12-20",
+        "lien": "https://avisdeces.emontpetit-fils.ca/avis/web/avis-de-deces/claudette-levac-nee-rinfret",
+        "salon": "E. Montpetit & fils",
+        "date_publication": "2026-12-22"
+    },
+    {
         "nom": "Mme Michelyne St-Aubin Duquette",
         "date_deces": "2026-12-21",
         "lien": "https://www.jalarin.com/obituaries/mme-michelyne-st-aubin-duquette/",
