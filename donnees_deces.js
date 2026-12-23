@@ -1,5 +1,12 @@
 const donneesDeces = [
     {
+        "nom": "M. Denis Vaudrin",
+        "date_deces": "2026-12-22",
+        "lien": "https://www.jalarin.com/obituaries/m-denis-vaudrin/",
+        "salon": "J.A. Larin & Fils",
+        "date_publication": "2026-12-23"
+    },
+    {
         "nom": "Mme Pierrette Brassard Boulanger",
         "date_deces": "2026-12-22",
         "lien": "https://www.jalarin.com/obituaries/mme-pierrette-brassard-boulanger/",
