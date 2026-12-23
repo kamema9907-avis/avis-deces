@@ -1,5 +1,12 @@
 const donneesDeces = [
     {
+        "nom": "Gabriel Langelier",
+        "date_deces": "2026-12-16",
+        "lien": "https://avisdeces.emontpetit-fils.ca/avis/web/avis-de-deces/gabriel-langelier",
+        "salon": "E. Montpetit & fils",
+        "date_publication": "2026-12-23"
+    },
+    {
         "nom": "M. Denis Vaudrin",
         "date_deces": "2026-12-22",
         "lien": "https://www.jalarin.com/obituaries/m-denis-vaudrin/",
