@@ -1,5 +1,12 @@
 const donneesDeces = [
     {
+        "nom": "Yvon Pilon",
+        "date_deces": "2026-12-21",
+        "lien": "https://avisdeces.emontpetit-fils.ca/avis/web/avis-de-deces/yvon-pilon",
+        "salon": "E. Montpetit & fils",
+        "date_publication": "2026-12-25"
+    },
+    {
         "nom": "Gabriel Langelier",
         "date_deces": "2026-12-16",
         "lien": "https://avisdeces.emontpetit-fils.ca/avis/web/avis-de-deces/gabriel-langelier",
